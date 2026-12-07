@@ -1,5 +1,7 @@
 # DavFoodEffects
 
+<img src="assets/dav-foodeffects-icon.webp" width="96" height="96" alt="DavFoodEffects icon">
+
 Define which potion effects food and other consumable items add, replace, or suppress.
 
 | Build detail | Value |
